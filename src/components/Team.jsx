@@ -3,24 +3,24 @@ import HeadSection from "../ui/HeadSection";
 
 const teamMembers = [
   {
-    name: "مهندس ملکی",
+    name: "مهندس احمد کاشانی",
     title: "کارشناس ارشد نفت",
-    image: "/woman1-500.jpg", // Replace with your image paths
+    image: "/mohandes-kashani.webp", // Replace with your image paths
   },
   {
-    name: "مهندس کمالی",
-    title: "کارشناس ارشد بازرگانی",
-    image: "/woman2-500.jpg",
+    name: "مهندس محمد یاسری ",
+    title: "کارشناس ارشد فرآیند",
+    image: "/mohandes-yaseri.webp",
   },
   {
-    name: "مهندس بزرگی",
-    title: "مدیر امور مالی",
-    image: "/man1-500.jpg",
+    name: "مهندس علی بزرگ زاده",
+    title: "کارشناس ارشد بهره برداری",
+    image: "/mohandes-fallahi.webp",
   },
   {
-    name: "مهندس کاظمی",
+    name: "مهندس رضا کاظمی",
     title: "سرپرست واحد صنعت",
-    image: "/man2-1000.jpg",
+    image: "/mohandes-rezaie.webp",
   },
 ];
 
